@@ -1,0 +1,7 @@
+/Users/bashisthapandey/Desktop/dotnet-projects/EventManagement/obj/Debug/net8.0/EventManagement.csproj.AssemblyReference.cache
+/Users/bashisthapandey/Desktop/dotnet-projects/EventManagement/obj/Debug/net8.0/EventManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bashisthapandey/Desktop/dotnet-projects/EventManagement/obj/Debug/net8.0/EventManagement.AssemblyInfoInputs.cache
+/Users/bashisthapandey/Desktop/dotnet-projects/EventManagement/obj/Debug/net8.0/EventManagement.AssemblyInfo.cs
+/Users/bashisthapandey/Desktop/dotnet-projects/EventManagement/obj/Debug/net8.0/EventManagement.csproj.CoreCompileInputs.cache
+/Users/bashisthapandey/Desktop/dotnet-projects/EventManagement/obj/Debug/net8.0/EventManagement.MvcApplicationPartsAssemblyInfo.cs
+/Users/bashisthapandey/Desktop/dotnet-projects/EventManagement/obj/Debug/net8.0/EventManagement.MvcApplicationPartsAssemblyInfo.cache
